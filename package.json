@@ -1,0 +1,1 @@
+{ "name": "viajes-navidad", "private": true, "type": "module", "scripts": { "test": "node --test" } }
