@@ -7,3 +7,6 @@
 .boton:focus-visible { outline-color: var(--blanco); }
 .paisaje { position: absolute; inset: auto 0 0; width: 100%; height: 320px; }
 .texto #cuenta { color: var(--luz); font-weight: 600; min-height: 1.6em; }
+.tren { animation: pasar 24s linear infinite; animation-delay: -8s; }
+@keyframes pasar { from { transform: translateX(-380px); } to { transform: translateX(1220px); } }
+@media (prefers-reduced-motion: reduce) { .tren { transform: translateX(420px); } }
