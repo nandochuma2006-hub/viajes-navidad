@@ -1,0 +1,4 @@
+details { border-bottom: 1px solid var(--linea); }
+summary { padding: 1.1rem 0; cursor: pointer; font: 700 1.4rem/1.2 "Gabarito", sans-serif; }
+summary:hover { color: var(--rojo); }
+details p { max-width: 58ch; margin: 0 0 1.4rem; }
