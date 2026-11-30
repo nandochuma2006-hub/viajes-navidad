@@ -2,3 +2,6 @@
 .nevada { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
 .nevada span { position: absolute; top: -10px; border-radius: 50%; background: var(--blanco); animation: caer linear infinite; }
 @keyframes caer { to { transform: translate(var(--deriva), 1000px); } }
+
+/* Aparición al bajar por la página */
+.por-aparecer { opacity: 0; }
