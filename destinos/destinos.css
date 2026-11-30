@@ -1,6 +1,6 @@
 .destinos { list-style: none; margin: 0; padding: 0; }
 .destinos { border-top: 2px solid var(--noche); }
-.destinos li { display: grid; grid-template-columns: 1.2fr .8fr 2fr; gap: 1.5rem; align-items: baseline; padding: 1.4rem 0; border-bottom: 1px solid var(--linea); }
+.destinos li { display: grid; grid-template-columns: 150px 175px 125px 1fr; gap: 1.25rem; align-items: center; padding: 1.4rem 0; border-bottom: 1px solid var(--linea); }
 .destinos h2, .destinos p { margin: 0; }
 .destinos h2 { font-size: 1.8rem; }
 .pais { font-weight: 600; }
@@ -8,3 +8,4 @@
 .mercado h2 { color: var(--rojo); }
 .luces h2 { color: var(--pino); }
 @media (max-width: 700px) { .destinos li { grid-template-columns: 1fr; gap: .3rem; } }
+.destinos img { display: block; width: 100%; height: auto; background: var(--linea); }
