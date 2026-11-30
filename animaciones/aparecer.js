@@ -18,7 +18,9 @@ export function aparecerAlVer(elementos) {
       animar(target, orden);
     });
   });
-  elementos.forEach((elemento) => {
+  // Lo que ya está en pantalla no se oculta, para que se lea de inmediato.
+  const debajo = [...elementos].filter((elemento) => elemento.getBoundingClientRect().top >= innerHeight);
+  debajo.forEach((elemento) => {
     elemento.classList.add("por-aparecer");
     observador.observe(elemento);
   });
