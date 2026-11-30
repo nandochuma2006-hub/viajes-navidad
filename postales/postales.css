@@ -3,5 +3,5 @@
 figure { margin: 0; padding: .8rem; background: var(--blanco); transition: transform .2s; }
 figure:nth-child(odd) { transform: rotate(-1.5deg); }
 figure:hover { transform: none; }
-figure svg { display: block; width: 100%; }
+figure img { display: block; width: 100%; height: auto; background: var(--linea); }
 figcaption { padding-top: .7rem; font-weight: 600; }
