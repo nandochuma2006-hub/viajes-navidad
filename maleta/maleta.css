@@ -1,1 +1,6 @@
 .lista { list-style: none; padding: 0; }
+.lista { max-width: 560px; border-top: 2px solid var(--noche); }
+.lista label { display: flex; gap: 1rem; align-items: center; padding: 1rem 0; border-bottom: 1px solid var(--linea); cursor: pointer; }
+.lista input { width: 1.4rem; height: 1.4rem; accent-color: var(--pino); }
+label:has(:checked) { text-decoration: line-through; }
+#avance { font-weight: 600; color: var(--pino); }
